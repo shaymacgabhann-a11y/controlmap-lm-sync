@@ -706,6 +706,14 @@
       "fingerprint": "7050fc4d8cf7d9c5",
       "initiative_id": "sy7e7p69",
       "status": "Proposed"
+    },
+    "e399db8f-634c-47be-8e8f-0f324f956a57:163": {
+      "assigned_user_id": null,
+      "cm_updated_at": "2026-12-21T20:14:30",
+      "code": "AI-4",
+      "fingerprint": "c9a8225de1f66406",
+      "initiative_id": "y7eck90j",
+      "status": "Proposed"
     }
   }
 }
